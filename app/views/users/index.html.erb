@@ -1,0 +1,11 @@
+
+
+<h1>Profils Lovy ❤️</h1>
+
+<h1>Users</h1>
+
+<% @users.each do |user| %>
+  <p>
+    <%= user.first_name %> - <%= user.age %> - <%= user.city %>
+  </p>
+<% end %>
